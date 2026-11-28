@@ -1,6 +1,48 @@
-Data Extraction Pipeline/.env
-First Rag Pipeline/.env
+
+# =====================================
+# Environment variables and API keys
+# =====================================
+.env
+.env.*
+
+# =====================================
+# Python cache files
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# =====================================
+# Virtual environments
+# =====================================
+venv/
+.venv/
+env/
+
+# =====================================
+# ChromaDB databases
+# =====================================
+chroma/
+
+# =====================================
+# PDF files that should not be uploaded
+# =====================================
 First Rag Pipeline/iso27001.pdf
-*.pyc
-/First Rag Pipeline/chroma
-First Rag Pipeline/__pycache__/
+Rag Web App with FastApi/iso27001.pdf
+
+# =====================================
+# IDE and editor files
+# =====================================
+.vscode/
+.idea/
+
+# =====================================
+# Operating system files
+# =====================================
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Logs
+# =====================================
+*.log
